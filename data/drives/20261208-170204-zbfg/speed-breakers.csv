@@ -1,0 +1,1 @@
+id,session,time_local,t_epoch_ms,lat,lon,press_lat,press_lon,press_lag_s,moved_m,peak_vertical_ms2,speed_kmh,heading_deg,gps_accuracy_m,refined,source

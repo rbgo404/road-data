@@ -1,0 +1,7 @@
+{
+ "schema": "speed-breaker-logger/breakers@1",
+ "updated": "2026-12-08T18:54:45.130+05:30",
+ "alert_radius_m": 50,
+ "count": 0,
+ "breakers": []
+}
