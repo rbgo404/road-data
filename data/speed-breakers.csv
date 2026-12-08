@@ -1,1 +1,2 @@
 id,session,time_local,t_epoch_ms,lat,lon,press_lat,press_lon,press_lag_s,moved_m,peak_vertical_ms2,speed_kmh,heading_deg,gps_accuracy_m,refined,source
+1,20261208-190528-nbde,2026-12-08T19:07:10.379+05:30,1796737030379,17.4578029,78.3633596,17.4578562,78.3634003,2.21,7.3,5.12,5.8,36,45.1,1,button

@@ -1,7 +1,27 @@
 {
  "schema": "speed-breaker-logger/breakers@1",
- "updated": "2026-12-08T19:02:41.180+05:30",
+ "updated": "2026-12-08T19:08:11.826+05:30",
  "alert_radius_m": 50,
- "count": 0,
- "breakers": []
+ "count": 1,
+ "breakers": [
+  {
+   "uid": "20261208-190528-nbde#1",
+   "id": 1,
+   "session": "20261208-190528-nbde",
+   "time": "2026-12-08T19:07:10.379+05:30",
+   "t_epoch_ms": 1796737030379,
+   "lat": 17.4578029,
+   "lon": 78.3633596,
+   "press_lat": 17.4578562,
+   "press_lon": 78.3634003,
+   "press_lag_s": 2.21,
+   "moved_m": 7.3,
+   "peak_vertical_ms2": 5.12,
+   "speed_kmh": 5.8,
+   "heading_deg": 36,
+   "gps_accuracy_m": 45.1,
+   "refined": true,
+   "source": "button"
+  }
+ ]
 }
